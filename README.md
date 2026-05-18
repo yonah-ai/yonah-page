@@ -76,7 +76,7 @@ The framework frontend upstream is the source from which the per-vertical refere
 
 | Vertical | Frontend repo | Status |
 |---|---|---|
-| Education | [yonah-edu-page](https://github.com/yonah-ai/yonah-edu-page) | reference implementation (companion to the IJAIED paper) |
+| Education | [yonah-page-edu](https://github.com/yonah-ai/yonah-page-edu) | active reference implementation |
 | Health | `yonah-page-health` | forthcoming — will fork this framework |
 | Hire | `yonah-page-hire` | forthcoming — will fork this framework |
 

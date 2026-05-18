@@ -1,5 +1,5 @@
 /**
- * Landing — Introduces Yonah and routes new visitors to login. See README + the framework paper at ACM TAAS.
+ * Landing — Introduces Yonah and routes new visitors to login. See README.
  *
  * Framework default: explains the seven-tool surface, the three-crew structure,
  * and the per-decision provenance commitment in vertical-agnostic language.
